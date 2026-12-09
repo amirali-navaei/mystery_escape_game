@@ -20,3 +20,8 @@ python starter.py
 - Finding a hidden key
 - Escaping from a locked room
 
+## Project Structure
+
+- `starter.py`: Main game file.
+- `README.md`: Project information.
+- `.gitignore`: Files to ignore.
