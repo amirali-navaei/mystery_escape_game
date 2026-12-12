@@ -11,6 +11,19 @@ The player wakes up in a locked room and must find a hidden key to escape. The g
 - Hidden key discovery
 - Locked door and escape challenge
 - Clear success and ending messages
+- Score system that rewards players for finding the hidden key and escaping the room
+- Final score displayed after successfully escaping
+## What's New in v1.1.0
+
+Version 1.1.0 introduces a new score system.
+
+- Players start with 0 points.
+- Finding the hidden key awards 10 points.
+- Successfully escaping the room awards 20 points.
+- The maximum score is 30 points.
+- Repeating the same action does not award extra points.
+
+
 
 ## How to Run
 1. Install Python 3.
